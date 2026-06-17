@@ -1,0 +1,6 @@
+node_modules/
+dist/
+output/
+pack-test/
+cache/
+tmp-tapeffect-analysis/
